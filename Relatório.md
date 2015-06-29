@@ -1,11 +1,8 @@
 Equipe:  
 
 Davi Braga Gomes  
-
 Marcos Tadeu Viana Aragão  
-
 Jader Soares (abandonou)  
-
 Rafael Holanda (abandonou)  
 
 
